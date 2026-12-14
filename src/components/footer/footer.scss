@@ -1,0 +1,22 @@
+.footer-box {
+  height: 80px;
+  font-weight: 500;
+  font-size: 14px;
+  background: #141b27;
+
+  .footer-logo {
+    position: relative;
+    width: 202px;
+    height: 30px;
+  }
+
+  .icon-footer {
+    cursor: pointer;
+    width: 34px;
+    height: 34px;
+  }
+
+  a{
+    color: rgba(255, 255, 255, 69%);
+  }
+}

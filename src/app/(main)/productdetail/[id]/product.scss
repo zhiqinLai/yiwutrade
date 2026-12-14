@@ -1,0 +1,263 @@
+.product_warp {
+    background-color: #fff;
+
+    .cate_row {
+        display: flex;
+        align-items: center;
+        height: 46px;
+        font-size: 12px;
+
+        a {
+            color: #666;
+        }
+    }
+
+    .product_info_line {
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #ECECEC;
+
+        &:last-child {
+            margin: 0;
+            border-bottom: none;
+        }
+    }
+
+
+    .product_name {
+        margin: 0;
+        font-weight: 800;
+        font-size: 22px;
+        color: var(--main-text-color);
+    }
+
+    .product_price {
+        font-size: 14px;
+        color: var(--main-text-color);
+
+        .product_price_item_price {
+            margin-bottom: 10px;
+            font-weight: 800;
+            font-size: 26px;
+            color: var(--sub-main-color-red);
+        }
+    }
+
+
+    .product_box_line {
+        margin-bottom: 20px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        .label {
+            width: 250px;
+            font-weight: 800;
+            font-size: 22px;
+            color: var(--main-text-color);
+        }
+
+        .value {
+            font-size: 14px;
+            color: var(--main-text-color);
+        }
+
+        .value_line {
+            margin-top: 15px;
+
+            &:first-child {
+                margin-top: 0;
+            }
+        }
+    }
+
+    .btn_send_inquiry {
+        cursor: pointer;
+        width: 200px;
+        height: 50px;
+        background-image: var(--gradient-primary);
+        border-radius: 25px;
+        font-weight: 600;
+        font-size: 16px;
+        color: #FFFFFF;
+
+        .anticon {
+            margin-left: 4px;
+            font-size: 12px;
+        }
+    }
+
+
+    .shop_info {
+        cursor: pointer;
+        height: 120px;
+        padding: 12px 18px;
+        margin-bottom: 20px;
+        border-radius: 14px;
+        background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/product_store_bg.png");
+        background-size: 100% 120px;
+
+        &.hover_info {
+            .shop_info_name {
+                color: var(--sub-main-color-red);
+            }
+
+            .icon_rt_arrow {
+                color: var(--sub-main-color-red);
+            }
+        }
+
+        .shop_info_logo {
+            margin-right: 16px;
+
+            img {
+                display: block;
+                border-radius: 50px;
+            }
+        }
+
+        .shop_info_box {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 50px;
+            overflow: hidden;
+        }
+
+        .shop_info_p {
+            display: flex;
+            align-items: center;
+            height: 18px;
+        }
+
+        .shop_info_name {
+            margin-bottom: 0;
+            font-weight: 600;
+            font-size: 18px;
+            color: var(--main-text-color);
+        }
+
+        .icon_rt_arrow {
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+
+        .line_desc {
+            padding: 2px 14px;
+            margin-right: 12px;
+            font-weight: 500;
+            font-size: 14px;
+            color: #936739;
+            background: #FCF4E7;
+            border-radius: 4px;
+        }
+
+        .shop_info_address {
+            margin-top: 18px;
+            font-size: 14px;
+            color: var(--main-text-color);
+        }
+    }
+
+    .box_product_info {
+        position: sticky;
+        top: 130px !important;
+        padding: 40px;
+        z-index: 1;
+        max-height: calc(100vh - 230px);
+        overflow-y: auto;
+        background: #FFFFFF;
+        box-shadow: 0 0 22px 0 #00000024;
+        border-radius: 20px;
+        transition: opacity 0.3s ease;
+    }
+
+
+
+    // 左边
+    .product_img {
+        position: relative;
+        width: 100%;
+        height: 562px;
+        background: #FAFAFA;
+
+        img {
+            object-fit: contain;
+        }
+
+        .product_collect {
+            cursor: pointer;
+            position: absolute;
+            top: 22px;
+            right: 22px;
+        }
+
+        .product_in_look_for {
+            cursor: pointer;
+            position: absolute;
+            top: 108px;
+            right: 22px;
+        }
+    }
+
+    .product_desc {
+        margin-top: 40px;
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+    }
+
+    .carousel-item-box {
+
+        cursor: pointer;
+
+        &.active {
+            .carousel-item {
+                border-color: #e81919;
+            }
+        }
+
+        .carousel-item {
+            box-sizing: border-box;
+            position: relative;
+            width: 90%;
+            padding-top: 90%;
+            margin: 0 auto;
+            border-radius: 14px;
+            border: 1px solid transparent;
+            overflow: hidden;
+
+            img {
+                object-fit: contain;
+            }
+        }
+    }
+
+    .carousel-wrapper {
+        position: relative;
+        padding: 0 60px;
+        margin: 40px 0 20px;
+
+        .navigation-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            z-index: 1;
+        }
+
+        .prev {
+            left: 0;
+        }
+
+        .next {
+            right: 0;
+        }
+    }
+}

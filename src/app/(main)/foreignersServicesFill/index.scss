@@ -1,0 +1,65 @@
+.fill_info_services_warp {
+    background-color: #F5F7FB;
+
+    .top_banner {
+        height: 473px;
+        margin: 0 auto;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/foreigners_services_fill_bg.png");
+        background-size: 1920px 473px;
+        background-color: #DCDDE0;
+
+        h2 {
+            padding-top: 122px;
+            margin: 0;
+            font-family: AlibabaPuHuiTi_2_105_Heavy;
+            font-weight: 900;
+            font-size: 55px;
+            color: var(--main-text-color);
+        }
+    }
+
+    .content_box {
+        margin-top: -120px;
+        padding: 40px 0;
+        border-radius: 12px;
+        background: #fff;
+
+        .content {
+            width: 80%;
+            margin: 0 auto;
+
+            .title {
+                margin-bottom: 36px;
+                text-align: center;
+                font-family: PingFangSC-Semibold;
+                font-weight: 600;
+                font-size: 28px;
+                color: var(--main-text-color);
+            }
+        }
+
+        h5 {
+            margin-bottom: 30px;
+            font-family: Arial-BoldMT;
+            font-weight: bolder;
+            font-size: 16px;
+            color: var(--main-text-color);
+        }
+
+        .service_content {
+            margin-bottom: 40px;
+        }
+    }
+
+    button.submit-btn {
+        display: block;
+        width: 160px;
+        height: 44px;
+        margin: 0 auto;
+        background: var(--gradient-primary);
+        border-radius: 25px;
+        transition: all 0.4s ease;
+    }
+}

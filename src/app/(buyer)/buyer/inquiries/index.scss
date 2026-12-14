@@ -1,0 +1,83 @@
+.inquiry-list {
+
+    .inquiry-list-box {
+        margin-bottom: 20px;
+    }
+
+    .inquiry-list-item {
+        margin-bottom: 16px;
+        background: #F5F7FB;
+        border-radius: 10px;
+    }
+
+    .inquiry-item-header {
+        padding: 10px 14px;
+        border-bottom: 1px solid #ECECEC;
+    }
+
+    .inquiry-item-store {
+        cursor: pointer;
+        font-family: PingFangSC-Medium;
+        font-weight: 500;
+        font-size: 16px;
+        color: var(--main-text-color);
+    }
+
+    .inquiry-item-time {
+        font-size: 12px;
+        color: #999999;
+    }
+
+    .inquiry-item-body {
+        padding: 20px 14px;
+    }
+
+    .inquiry-item-prod-img {
+        margin-right: 12px;
+        border-radius: 8px;
+    }
+
+    .inquiry-item-prod-info {
+        height: 120px;
+    }
+
+    .inquiry-item-prod-name {
+        cursor: pointer;
+        font-family: PingFangSC-Regular;
+        font-size: 14px;
+        color: var(--main-text-color);
+    }
+
+    .inquiry-item-prod-price {
+        font-family: PingFangSC-Semibold;
+        font-weight: 600;
+        font-size: 18px;
+        color: var(--main-text-color-red);
+        letter-spacing: 0.42px;
+    }
+
+    .inquiry-item-details-btn {
+        cursor: pointer;
+        margin-bottom: 10px;
+        font-family: PingFangSC-Medium;
+        font-weight: 500;
+        font-size: 18px;
+        text-align: center;
+        color: #0091FF;
+        letter-spacing: 0.42px;
+    }
+
+    .inquiry-item-details-status {
+        font-family: PingFangSC-Regular;
+        font-size: 14px;
+        color: #999999;
+        letter-spacing: 0.33px;
+    }
+
+    .inquiry-item-status {
+        padding: 10px 14px;
+        font-family: PingFangSC-Regular;
+        font-size: 16px;
+        color: #666666;
+    }
+}

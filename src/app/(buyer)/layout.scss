@@ -1,0 +1,57 @@
+.buyer-layout {
+    min-height: 100vh;
+
+    .main-container {
+        min-height: calc(100vh - 177px);
+        margin-top: 16px;
+    }
+
+    .buyer_nav {
+        width: 248px;
+        padding: 30px 28px;
+        margin-right: 16px;
+        background: #FFFFFF;
+        border-radius: 14px;
+
+        .nav_item {
+            margin-bottom: 20px;
+        }
+
+        .nav_title {
+            font-family: PingFangSC-Semibold;
+            font-weight: 600;
+            font-size: 16px;
+            color: #333333;
+        }
+
+        .nav_list_item {
+            display: block;
+            padding-left: 20px;
+            margin-top: 15px;
+            font-size: 14px;
+            color: #333333;
+
+            &.active {
+                color: var(--sub-main-color-red);
+                font-weight: 600;
+            }
+
+            &:hover {
+                color: var(--sub-main-color-red);
+                font-weight: 600;
+            }
+        }
+    }
+
+
+    .buyer_box {
+        flex: 1;
+    }
+
+    .buyer_content {
+        height: 100%;
+        padding: 28px 40px;
+        background: #FFFFFF;
+        border-radius: 14px;
+    }
+}

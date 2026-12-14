@@ -1,0 +1,99 @@
+.in_factory_container {
+
+    background-color: #F5F7FB;
+
+    .top_banner {
+        height: 473px;
+        margin: 0 auto;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/factory_service_bg.png");
+        background-size: 1920px 473px;
+        background-color: #DCDDE0;
+
+        h2 {
+            padding-top: 96px;
+            font-family: AlibabaPuHuiTi_2_105_Heavy;
+            font-weight: 900;
+            font-size: 55px;
+            color: var(--main-text-color);
+        }
+    }
+
+    .content_warp {
+        margin-top: -160px;
+        padding: 28px 40px;
+        border-radius: 12px;
+        background: #fff;
+    }
+
+
+    .content_box {
+        display: flex;
+
+
+        .factory_info_desc {
+            position: relative;
+            width: 541px;
+
+            .factory_from_bg {
+                width: 100%;
+            }
+        }
+
+        .content {
+            flex: 1;
+            padding-left: 44px;
+            margin-left: 44px;
+            border-left: 1px solid #ececec;
+
+            .title {
+                margin-bottom: 20px;
+                font-family: Arial-BoldMT;
+                font-weight: BoldMT;
+                font-size: 16px;
+                color: var(--main-text-color);
+            }
+        }
+
+        .factory_info_item {
+            padding: 14px;
+            margin-bottom: 38px;
+            background: #F5F7FB;
+            border-radius: 10px;
+
+            .factory_info_item_cont {
+                height: 75px;
+                font-family: PingFangSC-Regular;
+                font-size: 14px;
+                color: var(--main-text-color);
+            }
+
+            h3 {
+                font-family: PingFangSC-Medium;
+                font-size: 16px;
+                color: var(--main-text-color);
+            }
+        }
+
+        .factory_info_item_img {
+            margin-right: 16px;
+            border-radius: 8px;
+        }
+
+    }
+
+    .submit-btn-cont {
+        margin: 60px 0 20px;
+    }
+
+
+    .submit-btn {
+        display: flex;
+        width: 160px;
+        height: 44px;
+        margin: 0 auto;
+        background-image: var(--gradient-primary);
+        border-radius: 25px;
+    }
+}

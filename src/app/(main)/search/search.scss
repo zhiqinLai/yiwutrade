@@ -1,0 +1,200 @@
+.search_container {
+    min-height: calc(100vh - 194px);
+    padding-bottom: 20px;
+    background-color: #F4F4F4;
+
+    .product_warp {
+        background-color: #F4F4F4;
+    }
+
+
+    .search_nav {
+        display: flex;
+        align-items: center;
+
+        .search_nav_item {
+            cursor: pointer;
+            position: relative;
+            padding: 16px 0;
+            margin-right: 50px;
+            font-family: PingFangSC-Regular;
+            font-size: 16px;
+            color: var(--main-text-color);
+
+            &.active {
+                color: var(--main-text-color);
+                font-family: PingFangSC-Semibold;
+                font-weight: 600;
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    bottom: 4px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    width: 25px;
+                    height: 3px;
+                    border-radius: 2px;
+                    background-color: var(--main-text-color);
+                }
+            }
+        }
+    }
+
+    .filters_bx {
+        width: 300px;
+        margin: 10px 10px 0 0;
+        font-family: PingFangSC-Regular;
+        font-size: 14px;
+        color: var(--main-text-color);
+
+        .filters_cont {
+            padding: 18px;
+            background: #FFFFFF;
+            border-radius: 14px;
+
+        }
+
+        .title {
+            font-family: PingFangSC-Medium;
+            font-weight: 500;
+            font-size: 20px;
+        }
+
+        .sub_title {
+            margin: 20px 0 10px;
+            font-family: PingFangSC-Medium;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .ant-radio-group {
+            display: flex;
+            flex-direction: column;
+
+            .radio_item {
+                margin-bottom: 10px;
+
+                &:last-child {
+                    margin-bottom: 0;
+                }
+
+                &:hover {
+                    .ant-radio-inner {
+                        border-color: var(--sub-main-color-red);
+                    }
+                }
+
+                .ant-radio-checked .ant-radio-inner {
+                    border-color: var(--sub-main-color-red);
+                    background-color: var(--sub-main-color-red);
+                }
+            }
+        }
+    }
+
+    .product_list_bx {
+        flex: 1;
+    }
+
+    .product_list {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+
+
+        .li_product {
+            width: calc(25% - 20px);
+        }
+    }
+
+    .price_bx {
+        font-size: 14px;
+        color: var(--main-text-color);
+
+        .price_item_split {
+            margin: 0 10px;
+        }
+    }
+
+    .filters_btn_group {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: 30px;
+
+        .filters_btn {
+            cursor: pointer;
+            width: 114px;
+            height: 40px;
+            font-family: PingFangSC-Regular;
+            font-weight: 400;
+            font-size: 14px;
+            color: #E81919;
+            border: 2px solid #E81919;
+            border-radius: 20px;
+
+            &.commit {
+                color: #fff;
+                background-image: var(--gradient-primary);
+            }
+        }
+    }
+
+    .lode_more {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 120px;
+        height: 40px;
+        margin: 10px auto;
+        font-family: PingFangSC-Regular;
+        font-size: 16px;
+        color: #fff;
+        border-radius: 12px;
+        background-image: var(--gradient-primary);
+        cursor: pointer;
+
+    }
+
+    .suppliers_list {
+        padding-top: 20px;
+    }
+
+
+    .identifying_product_list {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .identifying_pic_bx {
+        display: flex;
+        align-items: flex-end;
+        margin: 20px 0;
+
+
+        .pic_item {
+            cursor: pointer;
+            position: relative;
+            width: 80px;
+            height: 80px;
+            margin-left: 14px;
+            background-color: #fafafa;
+            border: 1px solid transparent;
+
+            &:first-child {
+                width: 104px;
+                height: 104px;
+            }
+
+            &.active {
+                border-color: var(--sub-main-color-red);
+            }
+
+            .pic_img {
+                object-fit: contain;
+            }
+        }
+    }
+}

@@ -1,0 +1,111 @@
+.send_warp {
+
+
+    .title {
+        padding: 22px 0;
+        font-weight: bolder;
+        font-size: 20px;
+        color: var(--main-text-color);
+    }
+
+    .content_bx {
+        padding: 40px 0;
+        background: #FFFFFF;
+        border-radius: 14px 14px 0px 0px;
+    }
+
+    .content {
+        width: 1000px;
+        margin: 0 auto;
+    }
+
+    .inp_bx {
+        margin-bottom: 20px;
+
+        .inp-title {
+            margin-bottom: 16px;
+            font-weight: bolder;
+            font-size: 16px;
+            color: var(--main-text-color);
+        }
+
+        p {
+            margin: 0;
+            font-size: 14px;
+            color: #999999;
+        }
+
+        .inp_desc {
+            padding: 10px 12px;
+            background: #F5F7FB;
+            border: 1px solid #E3E3E3;
+            border-top: 0;
+            border-radius: 0 0 6px 6px;
+        }
+
+        .ant-input-affix-wrapper {
+            border-radius: 6px 6px 0px 0px;
+        }
+
+        .inp_desc_list {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .inp_desc_item {
+            cursor: pointer;
+            padding: 10px 20px;
+            margin: 16px 20px 0 0;
+            background: #FFFFFF;
+            border: 1px solid #BBBBBB;
+            border-radius: 21px;
+        }
+    }
+
+    .info_bx {
+        margin-bottom: 20px;
+        background: #F5F7FB;
+        border-radius: 10px;
+
+        .info_title {
+            padding: 10px 0 10px 14px;
+            font-weight: 500;
+            font-size: 16px;
+            color: var(--main-text-color);
+            border-bottom: 1px solid #ECECEC;
+        }
+
+        .info_cont {
+            padding: 20px 14px;
+            font-size: 14px;
+            color: var(--main-text-color);
+
+            .info_price {
+                font-weight: 600;
+                font-size: 18px;
+                color: var(--main-text-color-red);
+                letter-spacing: 0.42px;
+            }
+        }
+
+        .info_right {
+            height: 120px;
+            margin-left: 12px;
+        }
+
+        .info_product_img {
+            object-fit: cover;
+            border-radius: 6px;
+        }
+    }
+
+    button.submit-btn {
+        display: block;
+        width: 160px;
+        height: 44px;
+        margin: 0 auto;
+        background: var(--gradient-primary);
+        border-radius: 25px;
+    }
+}

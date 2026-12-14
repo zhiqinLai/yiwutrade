@@ -1,0 +1,84 @@
+.request_quotations {
+
+    background-color: #F5F7FB;
+
+    .top_banner {
+        height: 473px;
+        margin: 0 auto;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/request_quotations_bg.png");
+        background-size: 1920px 473px;
+        background-color: #DCDDE0;
+
+        h2 {
+            padding: 60px 0 44px;
+            margin: 0;
+            font-family: AlibabaPuHuiTi_2_105_Heavy;
+            font-weight: 900;
+            font-size: 55px;
+            color: var(--main-text-color);
+        }
+
+        p {
+            font-family: PingFangSC-Regular;
+            font-size: 24px;
+            color: var(--main-text-color);
+        }
+    }
+
+
+    .content_box {
+        margin-top: -120px;
+        padding: 40px 0;
+        border-radius: 12px;
+        background: #fff;
+
+        .content {
+            width: 80%;
+            margin: 0 auto;
+
+            .title {
+                margin-bottom: 36px;
+                text-align: center;
+                font-family: PingFangSC-Semibold;
+                font-weight: 600;
+                font-size: 28px;
+                color: var(--main-text-color);
+            }
+        }
+
+        .factory_info_item {
+            padding: 14px;
+            margin-bottom: 38px;
+            background: #F5F7FB;
+            border-radius: 10px;
+
+            .factory_info_item_cont {
+                height: 75px;
+                font-family: PingFangSC-Regular;
+                font-size: 14px;
+                color: var(--main-text-color);
+            }
+
+            h3 {
+                font-family: PingFangSC-Medium;
+                font-size: 16px;
+                color: var(--main-text-color);
+            }
+        }
+
+        .factory_info_item_img {
+            margin-right: 16px;
+            border-radius: 8px;
+        }
+
+
+        .submit-btn {
+            width: 160px;
+            height: 44px;
+            background-image: var(--gradient-primary);
+            border-radius: 25px;
+        }
+    }
+}

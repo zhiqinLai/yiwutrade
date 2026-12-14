@@ -1,0 +1,46 @@
+.profile_warp {
+
+    .title {
+        margin-bottom: 50px;
+        font-family: Arial-BoldMT;
+        font-weight: BoldMT;
+        font-size: 16px;
+        color: var(--main-text-color);
+    }
+
+
+    .form_item_text {
+        span {
+            cursor: pointer;
+            font-family: PingFangSC-Medium;
+            font-weight: 500;
+            font-size: 14px;
+            color: #0091FF;
+            text-decoration: underline;
+        }
+    }
+
+    .select_check_bx {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+
+        .check_item {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            margin: 0 20px 20px 0;
+            padding: 0 26px;
+            height: 36px;
+            font-size: 14px;
+            color: var(--main-text-color);
+            border: 1px solid #E3E3E3;
+            border-radius: 4px;
+
+            &.active {
+                color: var(--sub-main-color-red);
+                border-color: var(--sub-main-color-red);
+            }
+        }
+    }
+}

@@ -1,0 +1,89 @@
+.li_suppliers {
+    padding: 22px 26px;
+    margin-bottom: 20px;
+    background: #FFFFFF;
+    border-radius: 20px;
+
+    &:hover {
+        box-shadow: 0 2px 19px 0 #bebebeb0;
+    }
+
+    .suppliers_name {
+        margin-bottom: 12px;
+        font-family: PingFangSC-Semibold;
+        font-weight: 600;
+        font-size: 20px;
+        color: #2C3D59;
+    }
+
+    .line {
+        margin: 0 20px 20px 0;
+        font-size: 12px;
+        color: #666666;
+
+        .line_icon {
+            height: 18px;
+            margin-right: 5px;
+        }
+    }
+
+    .rt_bx {
+        width: 40%;
+    }
+
+    .suppliers_des_li {
+        margin-bottom: 12px;
+        font-size: 14px;
+    }
+
+    .suppliers_des_li_title {
+        color: #999999;
+    }
+
+    .suppliers_des_li_desc {
+        color: var(--main-text-color);
+    }
+
+    .lf_bx {
+        flex: 1;
+    }
+
+    .suppliers_product {
+        cursor: pointer;
+    }
+
+    .suppliers_product_img_item {
+        position: relative;
+        width: 100%;
+        padding-top: 100%;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .product_name {
+        margin: 8px 0;
+        height: 44px;
+        font-size: 16px;
+        color: #2F2F2F;
+        line-height: 22px;
+    }
+
+    .product_price {
+        font-family: PingFangSC-Semibold;
+        font-weight: 600;
+        font-size: 20px;
+        color: var(--main-text-color-red);
+    }
+
+    .btn_view {
+        cursor: pointer;
+        width: 121px;
+        height: 36px;
+        font-family: PingFangSC-Semibold;
+        font-weight: 600;
+        font-size: 14px;
+        color: #FFFFFF;
+        background-image: var(--gradient-primary);
+        border-radius: 19px;
+    }
+}

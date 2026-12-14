@@ -1,0 +1,17 @@
+.just_for_you {
+    padding-bottom: 10px;
+
+    .title {
+        padding: 30px 0;
+        font-weight: 600;
+        font-size: 32px;
+        color: var(--main-text-color);
+        line-height: 37px;
+    }
+
+
+    .product_bx {
+        flex-wrap: wrap;
+    }
+
+}

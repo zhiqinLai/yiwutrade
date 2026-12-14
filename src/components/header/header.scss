@@ -1,0 +1,415 @@
+// header.scss
+
+.page_header {
+    position: -webkit-sticky;
+    /* Safari 兼容 */
+    position: sticky;
+    top: 0;
+    /* 触发吸顶的临界点 */
+    z-index: 1000;
+    /* 确保元素在顶层 */
+    padding: 14px 0;
+    border-bottom: 1px solid #f1f1f1;
+    background-color: #fff;
+
+    .page_header_bx {
+        min-width: var(--minWidth);
+        max-width: var(--maxWidth);
+        margin: 0 auto;
+        padding: 0 40px;
+        font-size: 14px;
+    }
+
+    .header_logo_bx {
+        flex: 1;
+        position: relative;
+        height: 43px;
+        margin-right: 40px;
+        line-height: 43px;
+
+        .header_logo_region {
+            cursor: pointer;
+            max-width: 70%;
+            max-height: 100%;
+        }
+    }
+
+    .search_bar_bx {
+        margin: 0 40px;
+    }
+
+
+    .search_bx {
+        // width: 558px;
+        height: 36px;
+        font-size: 18px;
+        background: #FFFFFF;
+        border-radius: 30px;
+        border: 1px solid #E81919;
+
+        .search_input {
+            flex: 1;
+            margin-right: 18px;
+
+            &:focus {
+                box-shadow: none;
+            }
+
+            .ant-input-outlined {
+                border: none;
+            }
+
+            .ant-input-group-addon {
+                position: relative;
+                border: none;
+                background: transparent;
+
+                &::before {
+                    content: ' ';
+                    position: absolute;
+                    right: 0;
+                    height: 20px;
+                    top: 50%;
+                    border-right: 1px solid #d9d9d9;
+                    transform: translateY(-50%);
+                }
+
+                .ant-select-selector {
+                    color: var(--main-text-color);
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .search_icon {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 22px;
+            margin-top: 6px;
+        }
+
+        .search_btn {
+            cursor: pointer;
+            width: 84px;
+            height: 32px;
+            margin: 0 1px 0 18px;
+            font-weight: 500;
+            font-size: 15px;
+            color: #FFFFFF;
+            background: var(--gradient-primary);
+            border-radius: 25px;
+        }
+    }
+
+
+    .herder_top_nav {
+        margin-top: 8px;
+
+        .bg {
+            position: fixed;
+            top: 110px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+    }
+
+    .herder_top_nav_item {
+        cursor: pointer;
+        margin-right: 40px;
+        font-size: 18px;
+        color: var(--main-text-color);
+        line-height: 25px;
+
+        &:hover {
+            color: #E62C2C;
+        }
+
+        .icon_flex {
+            margin-right: 10px;
+        }
+    }
+
+    .header_all_categories {
+
+        &>span {
+            margin-left: 10px;
+        }
+
+        .all_categories_bx {
+            cursor: default;
+            display: none;
+        }
+
+        .categories_bx {
+            // flex: 1;
+            // display: flex;
+            min-width: 1200px;
+            max-width: 1580px;
+            margin: 0 auto;
+            padding: 10px 40px 0 40px;
+
+            .cate_line_item {
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                width: 350px;
+                height: 42px;
+                padding-left: 16px;
+                font-size: 14px;
+                color: var(--main-text-color);
+
+                &.active {
+                    font-weight: 600;
+                    background: #F2F2F2;
+                }
+            }
+
+            .cate_row_item {
+                overflow-y: auto;
+            }
+
+            .more_cate {
+                flex: 1;
+                border-left: 1px solid #EcEcEc;
+            }
+
+            .more_cate_list {
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+
+        }
+
+        &:hover {
+            .all_categories_bx {
+                display: flex;
+                position: absolute;
+                top: 100px;
+                left: 0;
+                right: 0;
+                height: 490px;
+                background-color: #fff;
+            }
+        }
+
+        .more_cate_title {
+            position: relative;
+            height: 42px;
+            padding-left: 40px;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--main-text-color);
+
+            &::after {
+                position: absolute;
+                left: 26px;
+                content: ' ';
+                width: 4px;
+                height: 14px;
+                background: var(--gradient-primary);
+                border-radius: 2px;
+            }
+        }
+
+        .more_cate_line {
+            cursor: pointer;
+            width: 104px;
+            margin: 0 28px 30px;
+            text-align: center;
+            font-size: 14px;
+            color: var(--main-text-color);
+
+            &:hover {
+                font-weight: 600;
+            }
+        }
+    }
+
+
+
+    .header-bar {
+        height: 52px;
+    }
+
+
+    .header_bar_item {
+        cursor: pointer;
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        height: 52px;
+        margin-left: 20px;
+        color: var(--main-text-color);
+        font-size: 14px;
+
+        &:hover {
+            color: #E62C2C;
+
+            .icon_home {
+                background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/icon_home_active.png");
+            }
+
+            .icon_user {
+                background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/icon_user_active.png");
+            }
+        }
+
+        &:first-child {
+            margin-left: 0;
+        }
+
+        &.bar_item_rfq {
+            color: #E62C2C;
+        }
+
+        .header_bar_item_icon {
+            font-size: 22px;
+            height: 30px;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        .icon_home {
+            width: 26px;
+            background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/icon_home.png");
+            background-size: 26px 24px;
+        }
+
+        .icon_user {
+            width: 20px;
+            background-image: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/PC/yiwuTrade/shop/icon_user.png");
+            background-size: 20px 23px;
+        }
+    }
+
+    .header_bar_btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 136px;
+        height: 36px;
+        margin-left: 20px;
+        font-weight: 500;
+        font-size: 14px;
+        color: #F24343;
+        border: 1px solid #F24343;
+        border-radius: 8px;
+
+        &:first-child {
+            margin-left: 0;
+        }
+
+        &:hover {
+            color: #fff;
+            background-color: #F24343;
+        }
+    }
+
+    .header_bar_line {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 20px;
+        font-weight: 500;
+        font-size: 14px;
+        color: var(--main-text-color);
+
+        span {
+            margin-left: 6px;
+        }
+
+        &:hover {
+            color: #F24343;
+        }
+    }
+
+    .header_btn_get_app {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 136px;
+        height: 36px;
+        margin-left: 20px;
+        font-weight: 500;
+        font-size: 14px;
+        color: #FFFFFF;
+        background: var(--gradient-primary);
+        box-shadow: 0px 3px 17px 0px rgba(247, 52, 52, 0.39);
+        border-radius: 7px;
+    }
+
+    .buyer_title {
+        flex: 1;
+        margin: 0 30px;
+        font-family: Arial-BoldMT;
+        font-weight: bolder;
+        font-size: 20px;
+        color: var(--main-text-color);
+    }
+
+}
+
+.header-popover {
+    padding: 10px;
+
+    .header-popover-title {
+        width: 234px;
+        height: 25px;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--main-text-color);
+        line-height: 25px;
+        text-align: center;
+        font-style: normal;
+    }
+
+    .header-popover-img-container {
+        cursor: pointer;
+    }
+
+    .header-popover-img {
+        width: 140px;
+    }
+}
+
+
+
+// @media (max-width: 1440px) {
+//     .page_header_bx {
+//         width: 1280px;
+
+//         .search_bx {
+//             width: 500px;
+//         }
+//     }
+
+// }
+
+
+// @media (max-width: 1660px) and (min-width: 1441px) {
+//     .page_header_bx {
+//         width: 1440px;
+//     }
+// }
+
+
+
+// @media (min-width: 1661px) {
+//     .page_header_bx {
+//         width: 1660px;
+//         margin: 0 auto;
+//     }
+// }

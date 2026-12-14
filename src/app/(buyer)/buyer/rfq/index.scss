@@ -1,0 +1,59 @@
+.rfq_warp {
+    .rfq_item {
+        margin-bottom: 20px;
+        background: #F5F7FB;
+        border-radius: 10px;
+    }
+
+    .rfq_item_header {
+        padding: 10px 14px;
+        font-weight: 500;
+        font-size: 16px;
+        color: var(--main-text-color);
+        border-bottom: 1px solid #ECECEC;
+    }
+
+    .rfq_item_body {
+        padding: 10px 14px;
+    }
+
+    .rfq_item_prod_name {
+        margin-bottom: 20px;
+        font-weight: 500;
+        font-size: 16px;
+        color: var(--main-text-color);
+    }
+
+    .rfq_item_btn_group {
+        height: 100%;
+        font-size: 16px;
+        font-weight: bold;
+        color: var(--main-text-color);
+
+        div {
+            cursor: pointer;
+        }
+
+        .btn_details {
+            margin-bottom: 20px;
+            color: #0091FF;
+        }
+
+        .btn_close {
+            color: var(--main-text-color-red);
+        }
+    }
+
+    .detail_pn {
+        padding: 10px 20px;
+        font-size: 16px;
+        color: var(--main-text-color);
+        border-top: 1px solid #E5E5E5;
+
+        span {
+            margin-right: 10px;
+            font-weight: bold;
+            color: var(--main-text-color-red);
+        }
+    }
+}

@@ -1,0 +1,124 @@
+.login-modal-wrap {
+    .login-modal-container {
+        margin: 30px 0;
+    }
+
+    .title {
+        font-weight: 600;
+        font-size: 24px;
+        color: #151515;
+        line-height: 33px;
+        margin-bottom: 20px;
+    }
+
+    .sub_title {
+        font-size: 14px;
+        color: #999;
+        line-height: 20px;
+        margin: -14px 0 20px;
+    }
+
+    .loginBtn {
+        width: 428px;
+        height: 56px;
+        background: linear-gradient(139deg, #1580f3 0%, #43a0ff 100%);
+        box-shadow: 0 0 14px 0 rgba(52, 141, 247, 39%);
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 24px;
+        text-align: center;
+        line-height: 56px;
+        color: white;
+        margin-top: 8px;
+        cursor: pointer;
+    }
+
+    .abtn {
+        font-weight: 400;
+        font-size: 14px;
+        color: #999;
+        line-height: 20px;
+        cursor: pointer;
+    }
+
+    .abtn:hover {
+        color: rgb(0, 145, 255);
+    }
+
+    .login-input-box {
+        width: 428px;
+        height: 56px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        margin-bottom: 35px;
+        position: relative;
+    }
+
+    .inputInnerBox {
+        display: flex;
+        align-items: center;
+        height: 56px;
+    }
+
+    .login-input-box-active {
+        border: 1px solid var(--main-text-color);
+    }
+
+    .inputSide {
+        position: absolute;
+        top: -8px;
+        left: 20px;
+        background-color: white;
+        padding: 0 5px;
+    }
+
+    .login-select-region {
+        .select-drop-down-platform {
+            width: 360px;
+        }
+    }
+
+    .btmTetx {
+        font-size: 12px;
+        color: #999;
+        line-height: 17px;
+        text-align: center;
+
+        a {
+            margin: 0 4px;
+        }
+
+        span {
+            cursor: pointer;
+            color: #1580f3;
+        }
+    }
+
+    .btm_text {
+        font-size: 14px;
+        color: #999;
+        line-height: 20px;
+        cursor: pointer;
+
+        &:hover {
+            color: #1580f3;
+        }
+    }
+
+    .p_desc {
+        margin: 0;
+        font-size: 12px;
+        color: #999;
+        line-height: 22px;
+    }
+
+    .google_login_bx {
+        margin-bottom: 20px;
+
+        img {
+            cursor: pointer;
+            width: 42px;
+            height: 42px;
+        }
+    }
+}

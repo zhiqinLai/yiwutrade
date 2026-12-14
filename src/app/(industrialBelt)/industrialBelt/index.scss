@@ -1,0 +1,412 @@
+.industrial_belt_warp {
+
+    .map_box {
+        position: relative;
+        z-index: 1;
+        height: 100%;
+    }
+
+    #map_container {
+        height: 100%;
+
+        .amap-logo,
+        .amap-copyright {
+            display: none !important;
+        }
+
+        .amap-toolbar {
+            right: 100px;
+            top: 20px;
+        }
+    }
+
+
+    .industrial_belt_content {
+
+        height: calc(100vh - 81px);
+
+        .box_warp {
+            position: relative;
+            z-index: 2;
+            height: 0;
+            margin-top: calc(-100vh + 100px);
+        }
+
+        .cyd_base_list_bx {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            width: 290px;
+            padding: 30px 0;
+        }
+
+
+    }
+
+
+    .cyd_info_bx {
+        max-height: calc(100vh - 120px);
+        background: #FFFFFF;
+        box-shadow: 0 8px 8px 0 #00000014;
+        border-radius: 6px;
+        overflow-y: auto;
+        transition: width 0.5s ease;
+
+        .cyd_base_item {
+            cursor: pointer;
+            margin-bottom: 26px;
+            text-align: center;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+
+            &:hover {
+
+                .cyd_base_item_title,
+                .cyd_base_item_line {
+                    opacity: 1;
+                }
+
+                .cyd_base_item_title {
+                    color: var(--sub-main-color-red);
+                    font-weight: 600;
+                }
+
+                .cyd_base_item_img {
+                    transform: scale(1.1);
+                    transition: all .3s;
+                    box-shadow: 0px 0px 17px 0px rgba(0, 0, 0, 0.22);
+                }
+            }
+        }
+
+        .cyd_base_item_img {
+            position: relative;
+            width: 162px;
+            height: 110px;
+            margin: 0 auto;
+        }
+
+        .cyd_base_item_title,
+        .cyd_base_item_line {
+            font-size: 14px;
+            color: var(--main-text-color);
+            opacity: 0.63;
+        }
+
+        .cyd_base_item_title {
+            margin: 10px 0 4px;
+            font-weight: 500;
+            font-size: 18px;
+
+        }
+
+    }
+
+    .back_item {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        margin-bottom: 10px;
+        padding: 20px 0 10px;
+        color: #0091ff;
+        font-size: 18px;
+        background: #fff;
+        border-bottom: 1px solid #ececec;
+        cursor: pointer;
+    }
+
+
+    .cyd_base_info_bx {
+        width: 485px;
+        padding: 0 20px 20px;
+
+        .title {
+            color: var(--main-text-color);
+            font-weight: 600;
+            font-size: 28px;
+            font-family: CustomFont;
+            line-height: 37px;
+        }
+
+        .address {
+            margin: 4px 0 10px;
+            color: var(--main-text-color);
+            font-weight: 600;
+            font-size: 20px;
+            font-family: PingFangSC, PingFang SC;
+            line-height: 30px;
+        }
+
+        .pic {
+            position: relative;
+            height: 220px;
+        }
+
+        .introduction {
+            margin: 10px 0 20px 0;
+            color: var(--main-text-color);
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .come_in {
+            height: 40px;
+            margin-top: 24px;
+            padding: 0 10px;
+            color: #fff;
+            font-size: 16px;
+            line-height: 40px;
+            background: #0075ce;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all .3s ease-in-out;
+
+            &:hover {
+                opacity: .8;
+            }
+        }
+
+        .shop_item {
+            cursor: pointer;
+            padding: 0 10px;
+
+            .shop_item_pic {
+                position: relative;
+                padding-top: 100%;
+            }
+
+            .shop_item_name {
+                margin: 10px 0 0;
+                color: var(--main-text-color);
+                font-weight: 500;
+                font-size: 16px;
+            }
+        }
+
+        .cyd_back_bx {
+            left: 525px;
+        }
+    }
+
+    .cyd_base_details_bx {
+        // width: 100%;
+        padding: 0 20px 20px;
+
+        .cyd_back_bx {
+            right: 40px;
+        }
+
+        .cyd_pic_info {
+            padding: 0 20px;
+        }
+
+        .cyd_pic_info_item {
+            padding: 8px;
+        }
+
+        .cyd_pic_info_item_pic {
+            position: relative;
+            height: 200px;
+        }
+
+        .cyd_name_info {
+            position: relative;
+            padding: 0 20px;
+            margin-bottom: 20px;
+            font-size: 30px;
+            color: var(--main-text-color);
+            line-height: 37px;
+
+            &::after {
+                content: "";
+                display: inline-block;
+                position: absolute;
+                bottom: -10px;
+                left: 20px;
+                width: 50%;
+                height: 8px;
+                background: linear-gradient(139deg, #1580f3, rgba(67, 160, 255, 0));
+            }
+
+            span {
+                margin-left: 12px;
+                font-size: 16px;
+                color: #999;
+            }
+        }
+
+        .cyd_desc_info {
+            padding: 0 20px;
+            margin-bottom: 10px;
+            font-size: 18px;
+            color: var(--main-text-color);
+            line-height: 30px;
+        }
+
+        .shop_list {
+            padding: 0 30px;
+            overflow: hidden;
+
+            &>div {
+                overflow: auto;
+            }
+
+            .shop_item {
+                position: relative;
+                cursor: pointer;
+                padding: 10px 0;
+
+                &:hover {
+                    .shop_item_desc {
+                        display: block;
+                    }
+                }
+
+                &:nth-child(odd) {
+                    background-color: #ededed;
+                }
+            }
+        }
+
+        .shop_item_desc {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 10px;
+            font-size: 14px;
+            line-height: 18px;
+            color: #fffefe;
+            overflow: hidden;
+            background: #2868e5;
+
+            .shop_item_desc_name {
+                margin-bottom: 12px;
+                color: #fffefe;
+                font-size: 16px;
+            }
+        }
+
+        .shop_item_pic_bx {
+            position: relative;
+            padding-top: 50%;
+
+            .shop_item_pic {
+                position: absolute;
+                left: 50%;
+                top: 0;
+                width: 50%;
+                height: 100%;
+                margin-bottom: 10px;
+                transform: translateX(-50%);
+                border-radius: 100%;
+                overflow: hidden;
+            }
+        }
+
+        .shop_item_name {
+            margin: 0;
+            text-align: center;
+        }
+
+
+    }
+
+
+    .cyd_back_bx {
+        position: absolute;
+        top: 0;
+        width: 114px;
+        height: 114px;
+        color: #fff;
+        font-size: 16px;
+        background: url("https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/2/cyd/reload_cyd%402x.png") 50%;
+        background-size: cover;
+    }
+
+    .tab_box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 20px;
+        color: #454545;
+        font-size: 22px;
+        border-bottom: 1px solid #ddd;
+
+        .tab_item {
+            cursor: pointer;
+            flex: 1;
+            padding: 8px;
+            text-align: center;
+
+            &.active {
+                position: relative;
+                color: #2868e5;
+
+                &::after {
+                    position: absolute;
+                    bottom: 0;
+                    left: 50%;
+                    width: 218px;
+                    height: 4px;
+                    content: " ";
+                    background: #2868e5;
+                    border-radius: 2px;
+                    transform: translateX(-50%);
+
+                }
+            }
+        }
+    }
+
+    .shop_list_box {
+        padding: 0 20px;
+    }
+
+
+    .shop_list_item {
+        cursor: pointer;
+        padding: 12px;
+        border: 1px solid #ededed;
+        margin-bottom: 20px;
+
+        .shop_list_item_name {
+            font-size: 18px;
+            color: #0a0a0a;
+        }
+
+        .shop_list_item_main {
+            margin: 10px 0 12px;
+            font-size: 14px;
+            color: #474747;
+        }
+
+        .shop_list_item_prod_img {
+            position: relative;
+            width: 90%;
+            padding-top: 90%;
+        }
+    }
+
+    .markerIcon_bg {
+        position: relative;
+        width: 60px;
+        height: 78px;
+        background: url('https://public-read-bkt-oss.oss-cn-hangzhou.aliyuncs.com/2/cyd/map_icon%402x.png') center;
+        background-size: contain;
+
+        &_icon {
+            position: absolute;
+            top: 6px;
+            left: 6px;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+        }
+    }
+
+}
